@@ -1,1 +1,1 @@
-Welcome to the Alfred wiki!
+Bienvenue sur le Wiki d'Alfred
